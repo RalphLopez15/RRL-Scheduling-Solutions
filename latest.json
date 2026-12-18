@@ -1,11 +1,21 @@
 {
   "rrl": {
-    "version": "2.6.1",
-    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/rrl-2.6.1.zip",
-    "sha256": "f3f352e9a27faea1ec1c63852797d07eb9b9f6a1125a4d16ff422d875ad5201a",
-    "size": 288561,
+    "version": "2.6.2",
+    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/rrl-2.6.2.zip",
+    "sha256": "d4088a346405d5a944d4085df0d01ef585161215a6b4106a939c48e0a85d1f93",
+    "size": 289568,
     "important": false,
     "notes": [
+      {
+        "version": "2.6.2",
+        "date": "2026-12-18",
+        "title": "The Big Boss marble",
+        "items": [
+          "New: a Big Boss marble, black and gold with a crown. Turn it on for someone in Admin \u2192 Staff hours \u2192 Edit.",
+          "Update checks always get the newest version, even right after it's published."
+        ],
+        "features": []
+      },
       {
         "version": "2.6.1",
         "date": "2026-12-18",
@@ -45,12 +55,22 @@
     ]
   },
   "komcs": {
-    "version": "2.6.1",
-    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/komcs-2.6.1.zip",
-    "sha256": "cea5175c0eb30fdb02299116f7cf716000e38aa8d9e3bac0c0002f6fe27d7f4b",
-    "size": 295737,
+    "version": "2.6.2",
+    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/komcs-2.6.2.zip",
+    "sha256": "db7056d3923625b5cdb0c258fce12df044c32401f0a02d390ca55bb328cff753",
+    "size": 296737,
     "important": false,
     "notes": [
+      {
+        "version": "2.6.2",
+        "date": "2026-12-18",
+        "title": "The Big Boss marble",
+        "items": [
+          "New: a Big Boss marble, black and gold with a crown. Turn it on for someone in Admin \u2192 Staff hours \u2192 Edit.",
+          "Update checks always get the newest version, even right after it's published."
+        ],
+        "features": []
+      },
       {
         "version": "2.6.1",
         "date": "2026-12-18",
@@ -91,12 +111,22 @@
     ]
   },
   "kci": {
-    "version": "2.6.1",
-    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/kci-2.6.1.zip",
-    "sha256": "4607a4e8ebc92edcc0907a2128258899fe316625c4f46fe77554475438b34bb6",
-    "size": 285429,
+    "version": "2.6.2",
+    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/kci-2.6.2.zip",
+    "sha256": "17ad9c3efdf5b8400978d434d0573fc5dfe273af821df05ac7ed1cc12674a708",
+    "size": 286435,
     "important": false,
     "notes": [
+      {
+        "version": "2.6.2",
+        "date": "2026-12-18",
+        "title": "The Big Boss marble",
+        "items": [
+          "New: a Big Boss marble, black and gold with a crown. Turn it on for someone in Admin \u2192 Staff hours \u2192 Edit.",
+          "Update checks always get the newest version, even right after it's published."
+        ],
+        "features": []
+      },
       {
         "version": "2.6.1",
         "date": "2026-12-18",
