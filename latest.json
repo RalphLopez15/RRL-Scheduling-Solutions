@@ -1,11 +1,21 @@
 {
   "rrl": {
-    "version": "2.6.2",
-    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/rrl-2.6.2.zip",
-    "sha256": "d4088a346405d5a944d4085df0d01ef585161215a6b4106a939c48e0a85d1f93",
-    "size": 289568,
-    "important": false,
+    "version": "2.6.3",
+    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/rrl-2.6.3.zip",
+    "sha256": "5056dffaa620ab767beb4aac92348e88a8414c32ae7fc58436d72b62b9aedbe3",
+    "size": 289665,
+    "important": true,
     "notes": [
+      {
+        "version": "2.6.3",
+        "date": "2026-12-18",
+        "title": "Capacity fix",
+        "important": true,
+        "items": [
+          "Fixed: the Capacity screen's time slots were squashed into small circles after the staff clock-in update. They look normal again."
+        ],
+        "features": []
+      },
       {
         "version": "2.6.2",
         "date": "2026-12-18",
@@ -55,12 +65,22 @@
     ]
   },
   "komcs": {
-    "version": "2.6.2",
-    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/komcs-2.6.2.zip",
-    "sha256": "db7056d3923625b5cdb0c258fce12df044c32401f0a02d390ca55bb328cff753",
-    "size": 296737,
-    "important": false,
+    "version": "2.6.3",
+    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/komcs-2.6.3.zip",
+    "sha256": "54ff72c15e8907aa4ebd4332b1be0809b1ffcc19ed5f075fc0f78ea22e49eac8",
+    "size": 296835,
+    "important": true,
     "notes": [
+      {
+        "version": "2.6.3",
+        "date": "2026-12-18",
+        "title": "Capacity fix",
+        "important": true,
+        "items": [
+          "Fixed: the Capacity screen's time slots were squashed into small circles after the staff clock-in update. They look normal again."
+        ],
+        "features": []
+      },
       {
         "version": "2.6.2",
         "date": "2026-12-18",
@@ -111,12 +131,22 @@
     ]
   },
   "kci": {
-    "version": "2.6.2",
-    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/kci-2.6.2.zip",
-    "sha256": "17ad9c3efdf5b8400978d434d0573fc5dfe273af821df05ac7ed1cc12674a708",
-    "size": 286435,
-    "important": false,
+    "version": "2.6.3",
+    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/kci-2.6.3.zip",
+    "sha256": "f10525d2e292aeed1706aa188b1548ab1a5f13acdeda6a573978dc03f9153798",
+    "size": 286531,
+    "important": true,
     "notes": [
+      {
+        "version": "2.6.3",
+        "date": "2026-12-18",
+        "title": "Capacity fix",
+        "important": true,
+        "items": [
+          "Fixed: the Capacity screen's time slots were squashed into small circles after the staff clock-in update. They look normal again."
+        ],
+        "features": []
+      },
       {
         "version": "2.6.2",
         "date": "2026-12-18",
