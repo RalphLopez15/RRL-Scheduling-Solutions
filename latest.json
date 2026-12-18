@@ -1,11 +1,21 @@
 {
   "rrl": {
-    "version": "2.6.0",
-    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/rrl-2.6.0.zip",
-    "sha256": "1c15e140bddc4d1a9705868cf5f869501977441b1a95dcd1850902dc8403ed70",
-    "size": 288172,
+    "version": "2.6.1",
+    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/rrl-2.6.1.zip",
+    "sha256": "f3f352e9a27faea1ec1c63852797d07eb9b9f6a1125a4d16ff422d875ad5201a",
+    "size": 288561,
     "important": false,
     "notes": [
+      {
+        "version": "2.6.1",
+        "date": "2026-12-18",
+        "title": "Staff clock-in touch-ups",
+        "items": [
+          "Smaller staff marbles: the section tabs, staff seats, today's code and the name filter now fit on one line.",
+          "Adding or fixing staff hours: clock-out only asks for the time. It's on the same day as clock-in."
+        ],
+        "features": []
+      },
       {
         "version": "2.6.0",
         "date": "2026-12-18",
@@ -35,12 +45,22 @@
     ]
   },
   "komcs": {
-    "version": "2.6.0",
-    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/komcs-2.6.0.zip",
-    "sha256": "347281a0d2ec42296161668be066f31043075c6e961c86921d55b0cd34465a95",
-    "size": 295354,
+    "version": "2.6.1",
+    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/komcs-2.6.1.zip",
+    "sha256": "cea5175c0eb30fdb02299116f7cf716000e38aa8d9e3bac0c0002f6fe27d7f4b",
+    "size": 295737,
     "important": false,
     "notes": [
+      {
+        "version": "2.6.1",
+        "date": "2026-12-18",
+        "title": "Staff clock-in touch-ups",
+        "items": [
+          "Smaller staff marbles: the section tabs, staff seats, today's code and the name filter now fit on one line.",
+          "Adding or fixing staff hours: clock-out only asks for the time. It's on the same day as clock-in."
+        ],
+        "features": []
+      },
       {
         "version": "2.6.0",
         "date": "2026-12-18",
@@ -71,12 +91,23 @@
     ]
   },
   "kci": {
-    "version": "2.6.0",
-    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/kci-2.6.0.zip",
-    "sha256": "64ec23b4d7cc02f9f81905f498d44e76dff085f62ee871c2d19515b91b5deaa7",
-    "size": 284914,
+    "version": "2.6.1",
+    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/kci-2.6.1.zip",
+    "sha256": "4607a4e8ebc92edcc0907a2128258899fe316625c4f46fe77554475438b34bb6",
+    "size": 285429,
     "important": false,
     "notes": [
+      {
+        "version": "2.6.1",
+        "date": "2026-12-18",
+        "title": "Staff clock-in touch-ups",
+        "items": [
+          "The top bar is tidied up: the date now sits in the middle.",
+          "Smaller staff marbles: the section tabs, staff seats, today's code and the name filter now fit on one line.",
+          "Adding or fixing staff hours: clock-out only asks for the time. It's on the same day as clock-in."
+        ],
+        "features": []
+      },
       {
         "version": "2.6.0",
         "date": "2026-12-18",
