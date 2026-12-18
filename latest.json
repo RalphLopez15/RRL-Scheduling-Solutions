@@ -1,0 +1,65 @@
+{
+  "rrl": {
+    "version": "2.5.0",
+    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/rrl-2.5.0.zip",
+    "sha256": "34aa4d70ea7c57360c45da1007696c06820996ea6b4364dcdb24e4813396eb5a",
+    "size": 268787,
+    "important": false,
+    "notes": [
+      {
+        "version": "2.5.0",
+        "date": "2026-12-18",
+        "title": "Updates from inside the app",
+        "items": [
+          "New versions now arrive by themselves: an admin sees a banner with what's new, and picks Update now, Tonight, or Not this one.",
+          "Settings \u2192 Updates: turn on automatic updates and pick the time (they wait until nobody is checked in).",
+          "Before every update, the app backs up your students, accounts and history. If an update ever fails to start, the previous version comes back by itself.",
+          "Features can now be switched on and off from Settings \u2192 Features. No files to add by hand any more."
+        ],
+        "features": []
+      }
+    ]
+  },
+  "komcs": {
+    "version": "2.5.0",
+    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/komcs-2.5.0.zip",
+    "sha256": "a117779b2a5bb6c844d183536c4b73531f09c88be672e6a6596bdd4845c29dc1",
+    "size": 275942,
+    "important": false,
+    "notes": [
+      {
+        "version": "2.5.0",
+        "date": "2026-12-18",
+        "title": "Updates from inside the app",
+        "items": [
+          "New versions now arrive by themselves: an admin sees a banner with what's new, and picks Update now, Tonight, or Not this one.",
+          "Settings \u2192 Updates: turn on automatic updates and pick the time (they wait until nobody is checked in).",
+          "Before every update, the app backs up your students, accounts and history. If an update ever fails to start, the previous version comes back by itself.",
+          "Features can now be switched on and off from Settings \u2192 Features. No files to add by hand any more."
+        ],
+        "features": []
+      }
+    ]
+  },
+  "kci": {
+    "version": "2.5.0",
+    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/kci-2.5.0.zip",
+    "sha256": "4ceb697db80f189c4d116d3084a13f2ed0b8b2440642c8699063897cf1201584",
+    "size": 265365,
+    "important": false,
+    "notes": [
+      {
+        "version": "2.5.0",
+        "date": "2026-12-18",
+        "title": "Updates from inside the app",
+        "items": [
+          "New versions now arrive by themselves: an admin sees a banner with what's new, and picks Update now, Tonight, or Not this one.",
+          "Settings \u2192 Updates: turn on automatic updates and pick the time (they wait until nobody is checked in).",
+          "Before every update, the app backs up your students, accounts and history. If an update ever fails to start, the previous version comes back by itself.",
+          "Features can now be switched on and off from Settings \u2192 Features. No files to add by hand any more."
+        ],
+        "features": []
+      }
+    ]
+  }
+}
