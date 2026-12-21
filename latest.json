@@ -1,11 +1,22 @@
 {
   "rrl": {
-    "version": "2.6.3",
-    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/rrl-2.6.3.zip",
-    "sha256": "5056dffaa620ab767beb4aac92348e88a8414c32ae7fc58436d72b62b9aedbe3",
-    "size": 289665,
-    "important": true,
+    "version": "2.7.0",
+    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/rrl-2.7.0.zip",
+    "sha256": "a1e15b589b32909b85e96fc0b796989d2713bef8479790261964fa160cfc2bae",
+    "size": 301415,
+    "important": false,
     "notes": [
+      {
+        "version": "2.7.0",
+        "date": "2026-12-21",
+        "title": "Help & feedback, payroll and budget",
+        "items": [
+          "New: Admin \u2192 Help & feedback. Report a problem (with how urgent it is and an optional screenshot) or share an idea. Replies and progress show up under Sent.",
+          "New: Payroll in Staff hours. Add each person's pay per hour (Edit), then see wages for any pay period, with optional overtime (1.5\u00d7 after 40 hours a week) and employer taxes, plus a download for Excel.",
+          "New: Budget in Staff hours. Planned weekly hours from usual schedules next to the actual average of the last 4 weeks, with the monthly cost and how it compares to your budget."
+        ],
+        "features": []
+      },
       {
         "version": "2.6.3",
         "date": "2026-12-18",
@@ -65,12 +76,23 @@
     ]
   },
   "komcs": {
-    "version": "2.6.3",
-    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/komcs-2.6.3.zip",
-    "sha256": "54ff72c15e8907aa4ebd4332b1be0809b1ffcc19ed5f075fc0f78ea22e49eac8",
-    "size": 296835,
-    "important": true,
+    "version": "2.7.0",
+    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/komcs-2.7.0.zip",
+    "sha256": "6ca5941b184a540b0c69765fbb76aaacf7eb3e42919bac3d706eab2185060192",
+    "size": 308615,
+    "important": false,
     "notes": [
+      {
+        "version": "2.7.0",
+        "date": "2026-12-21",
+        "title": "Help & feedback, payroll and budget",
+        "items": [
+          "New: Admin \u2192 Help & feedback. Report a problem (with how urgent it is and an optional screenshot) or share an idea. Replies and progress show up under Sent.",
+          "New: Payroll in Staff hours. Add each person's pay per hour (Edit), then see wages for any pay period, with optional overtime (1.5\u00d7 after 40 hours a week) and employer taxes, plus a download for Excel. (Payroll and Budget come with Staff clock-in, which is off until you switch it on.)",
+          "New: Budget in Staff hours. Planned weekly hours from usual schedules next to the actual average of the last 4 weeks, with the monthly cost and how it compares to your budget."
+        ],
+        "features": []
+      },
       {
         "version": "2.6.3",
         "date": "2026-12-18",
@@ -131,12 +153,23 @@
     ]
   },
   "kci": {
-    "version": "2.6.3",
-    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/kci-2.6.3.zip",
-    "sha256": "f10525d2e292aeed1706aa188b1548ab1a5f13acdeda6a573978dc03f9153798",
-    "size": 286531,
-    "important": true,
+    "version": "2.7.0",
+    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/kci-2.7.0.zip",
+    "sha256": "a271e4587285386e6504b253e7083bb945f536f4385f68c3e566c50519167862",
+    "size": 298276,
+    "important": false,
     "notes": [
+      {
+        "version": "2.7.0",
+        "date": "2026-12-21",
+        "title": "Help & feedback, payroll and budget",
+        "items": [
+          "New: Admin \u2192 Help & feedback. Report a problem (with how urgent it is and an optional screenshot) or share an idea. Replies and progress show up under Sent.",
+          "New: Payroll in Staff hours. Add each person's pay per hour (Edit), then see wages for any pay period, with optional overtime (1.5\u00d7 after 40 hours a week) and employer taxes, plus a download for Excel.",
+          "New: Budget in Staff hours. Planned weekly hours from usual schedules next to the actual average of the last 4 weeks, with the monthly cost and how it compares to your budget."
+        ],
+        "features": []
+      },
       {
         "version": "2.6.3",
         "date": "2026-12-18",
