@@ -1,11 +1,22 @@
 {
   "rrl": {
-    "version": "2.7.1",
-    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/rrl-2.7.1.zip",
-    "sha256": "66286aa108d9cda24743d26b3cc05e9d0544a8419f5981d657bd0d7a1b9dbe99",
-    "size": 301789,
+    "version": "2.8.0",
+    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/rrl-2.8.0.zip",
+    "sha256": "6012c569c67919446ddf814a03fddeec39c8b9ad0306926bc35948d72fd11e6e",
+    "size": 308694,
     "important": false,
     "notes": [
+      {
+        "version": "2.8.0",
+        "date": "2026-12-21",
+        "title": "Welcome to Chimely",
+        "items": [
+          "The app is now called Chimely.",
+          "Chimely keys: a free week to try everything, then a plan. Admins see how many days are left at the top of the staff portal, and can enter a key any time from the menu (your name, top right) \u2192 Chimely key\u2026",
+          "When a free week or plan runs out, Chimely pauses but keeps everything. Enter a key to pick up where you left off."
+        ],
+        "features": []
+      },
       {
         "version": "2.7.1",
         "date": "2026-12-21",
