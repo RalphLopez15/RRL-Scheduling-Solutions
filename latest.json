@@ -1,11 +1,21 @@
 {
   "rrl": {
-    "version": "2.7.0",
-    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/rrl-2.7.0.zip",
-    "sha256": "a1e15b589b32909b85e96fc0b796989d2713bef8479790261964fa160cfc2bae",
-    "size": 301415,
+    "version": "2.7.1",
+    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/rrl-2.7.1.zip",
+    "sha256": "66286aa108d9cda24743d26b3cc05e9d0544a8419f5981d657bd0d7a1b9dbe99",
+    "size": 301789,
     "important": false,
     "notes": [
+      {
+        "version": "2.7.1",
+        "date": "2026-12-21",
+        "title": "Help & feedback is connected",
+        "items": [
+          "Help & feedback now reaches support. Anything you wrote before this update is sent automatically.",
+          "Update checks now see a new version right away."
+        ],
+        "features": []
+      },
       {
         "version": "2.7.0",
         "date": "2026-12-21",
@@ -76,12 +86,22 @@
     ]
   },
   "komcs": {
-    "version": "2.7.0",
-    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/komcs-2.7.0.zip",
-    "sha256": "6ca5941b184a540b0c69765fbb76aaacf7eb3e42919bac3d706eab2185060192",
-    "size": 308615,
+    "version": "2.7.1",
+    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/komcs-2.7.1.zip",
+    "sha256": "0e3479463367af75c163a0879d0ed890a06340882709c0e8ca1d709b7d40f91a",
+    "size": 308988,
     "important": false,
     "notes": [
+      {
+        "version": "2.7.1",
+        "date": "2026-12-21",
+        "title": "Help & feedback is connected",
+        "items": [
+          "Help & feedback now reaches support. Anything you wrote before this update is sent automatically.",
+          "Update checks now see a new version right away."
+        ],
+        "features": []
+      },
       {
         "version": "2.7.0",
         "date": "2026-12-21",
@@ -153,12 +173,22 @@
     ]
   },
   "kci": {
-    "version": "2.7.0",
-    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/kci-2.7.0.zip",
-    "sha256": "a271e4587285386e6504b253e7083bb945f536f4385f68c3e566c50519167862",
-    "size": 298276,
+    "version": "2.7.1",
+    "package": "https://raw.githubusercontent.com/RalphLopez15/RRL-Scheduling-Solutions/main/packages/kci-2.7.1.zip",
+    "sha256": "bd7bf8ab33d2c01398c718d939fd4105d53d751121c883aa5d2bee44e6d4c06b",
+    "size": 298651,
     "important": false,
     "notes": [
+      {
+        "version": "2.7.1",
+        "date": "2026-12-21",
+        "title": "Help & feedback is connected",
+        "items": [
+          "Help & feedback now reaches support. Anything you wrote before this update is sent automatically.",
+          "Update checks now see a new version right away."
+        ],
+        "features": []
+      },
       {
         "version": "2.7.0",
         "date": "2026-12-21",
